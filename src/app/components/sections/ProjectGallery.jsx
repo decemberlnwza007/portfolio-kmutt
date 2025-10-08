@@ -3,7 +3,7 @@
 import { useRef, useState, useEffect } from 'react';
 
 const PROJECTS = [
-  { id:'skntc-intern', name:'Internship Management (SKNTC)', desc:'ระบบจัดการฝึกงานครบลูป Export เอกสาร + Dashboard', stacks:['Vue 3','Node.js','PostgreSQL','Prisma','Tailwind'] },
+  { id:'gumlungjai foundation', name:'เว็บไซต์ขอทุนปริญญาตรีมูลนิธิกำลังใจ', desc:'เว็บไซต์ขอทุนปริญญาตรีมูลนิธิกำลังใจเพื่อความสะดวกต่อการส่งเอกสาร', stacks:['Vue 3', 'Tailwindcss','Node.js','Microsoft SQL Server','Pinia'] },
   { id:'lily-chatbot', name:'Lily Chatbot', desc:'แชตบอทโทนอุ่น ช่วยสุขภาพใจ + Prompt Design', stacks:['Next.js (App Router)','RSC','OpenAI API','Vercel','Tailwind'] },
   { id:'ev-rental', name:'EV Rental App', desc:'แอปเช่ารถไฟฟ้า UI คลีน จองง่าย แจ้งเตือนครบ', stacks:['React Native','Expo','Zustand','Stripe (mock)'] },
   { id:'portfolio-kmutt', name:'KMUTT Orange Portfolio', desc:'พอร์ตสมัครมหาลัย โทนส้ม พระจอมฯ เนียน ๆ', stacks:['Next.js 15','Tailwind','RSC','Turbopack'] },
@@ -23,10 +23,13 @@ export default function ProjectGallery() {
   const close = () => { setActive(null); dlgRef.current?.close?.(); };
 
   return (
-    <section id="projects" className="relative w-full bg-white py-14 md:py-20">
+    <section id="projects" className="relative overflow-hidden
+    w-screen left-1/2 right-1/2 -ml-[50vw] -mr-[50vw]
+    bg-white
+    scroll-mt-20">
       <div className="mx-auto max-w-12xl px-4 md:px-8">
         <div className="text-center max-w-12xl mx-auto">
-          <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-sm bg-[#FFEFE5] text-[#C94E0E]">ผลงานของฉัน</span>
+          <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-sm bg-[#FFEFE5] text-[#C94E0E]">ผลงาน</span>
           <h2 className="mt-4 text-3xl md:text-5xl font-extrabold tracking-tight text-[#0f172a]">Projects</h2>
           <p className="mt-2 text-[#334155]">คลิกชื่อผลงานเพื่อดูเทคโนโลยีที่ใช้</p>
         </div>

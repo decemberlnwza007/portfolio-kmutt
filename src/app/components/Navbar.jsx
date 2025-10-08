@@ -5,8 +5,9 @@ import { useEffect, useState } from 'react';
 const links = [
     { href: '#about', label: 'เกี่ยวกับ' },
     { href: '#education', label: 'ประวัติการศึกษา' },
-    { href: '#projects', label: 'ผลงาน' },
     { href: '#tournament', label: 'การแข่งขัน' },
+    { href: '#projects', label: 'ผลงาน' },
+    
     { href: '#certs', label: 'เกียรติบัตร' },
 ];
 
@@ -137,7 +138,6 @@ export default function Navbar() {
                 </div>
             </div>
 
-            {/* Mobile menu */}
             <div
                 className={[
                     'md:hidden transition-all duration-300 ease-out overflow-hidden bg-white border-t',

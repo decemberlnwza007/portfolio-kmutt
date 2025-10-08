@@ -27,7 +27,10 @@ export default function Education() {
     ];
 
     return (
-        <section id="education" className="relative w-screen left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] bg-white">
+        <section id="education" className="relative overflow-hidden
+    w-screen left-1/2 right-1/2 -ml-[50vw] -mr-[50vw]
+    bg-white
+    scroll-mt-20">
             <div className="pointer-events-none absolute -top-24 left-10 w-72 h-72 rounded-full bg-[#F37021]/15 blur-3xl"></div>
             <div className="pointer-events-none absolute -bottom-24 right-10 w-72 h-72 rounded-full bg-[#FFE7D4] blur-3xl"></div>
 
