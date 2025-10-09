@@ -10,7 +10,6 @@ export default function About() {
       "
     >
       <div className="mx-auto max-w-[120rem] px-4 md:px-6 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center min-h-[80vh] relative">
-        {/* ฝั่งซ้าย */}
         <div>
           <span className="inline-flex items-center font-bold gap-2 px-4 py-1.5 rounded-full text-sm bg-[#FFEFE5] text-[#C94E0E] shadow-sm">
             SCHOOL OF INFORMATION TECHNOLOGY | <div className="bg-sit text-white p-0.5 rounded-sm">SIT</div>
@@ -37,12 +36,9 @@ export default function About() {
           </div>
         </div>
 
-        {/* ฝั่งขวา */}
         <div className="relative flex justify-center md:justify-end">
-          {/* วงกลมตกแต่ง */}
           <div className="absolute w-[400px] h-[400px] bg-gradient-to-tr from-[#F37021]/20 to-[#FB7A2C]/10 rounded-full blur-3xl top-1/2 -translate-y-1/2 right-10 animate-pulse"></div>
 
-          {/* รูปคนยืน */}
           <img
             src="/mypic.png"
             alt="ธันวา standing"
@@ -50,7 +46,6 @@ export default function About() {
 
           />
 
-          {/* วัตถุเสริม */}
           <div className="absolute -bottom-10 -right-5 w-24 h-24 bg-gradient-to-tr from-[#F37021] to-[#FB7A2C] rounded-3xl rotate-12 blur-md opacity-70"></div>
         </div>
       </div>
