@@ -11,8 +11,8 @@ export default function About() {
     >
       <div className="mx-auto max-w-[120rem] px-4 md:px-6 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center min-h-[80vh] relative">
         <div>
-          <span className="inline-flex items-center font-bold gap-2 px-4 py-1.5 rounded-full text-sm bg-[#FFEFE5] text-[#C94E0E] shadow-sm">
-            SCHOOL OF INFORMATION TECHNOLOGY | <div className="bg-sit text-white p-0.5 rounded-sm">SIT</div>
+          <span className="inline-flex items-center font-bold gap-2 px-4 py-1.5 rounded-full text-sm bg-sit text-white shadow-sm">
+            <div>SCHOOL OF INFORMATION TECHNOLOGY</div> | <div className="bg-sit text-white p-0.5 rounded-sm">SIT</div>
           </span>
 
           <h1 className="mt-5 text-4xl md:text-6xl font-extrabold leading-tight text-[#0f172a]">
