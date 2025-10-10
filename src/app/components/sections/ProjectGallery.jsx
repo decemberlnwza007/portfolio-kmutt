@@ -5,8 +5,6 @@ import { useRef, useState, useEffect } from 'react';
 const PROJECTS = [
   { id:'gumlungjai foundation', name:'เว็บไซต์ขอทุนปริญญาตรีมูลนิธิกำลังใจ', desc:'เว็บไซต์ขอทุนปริญญาตรีมูลนิธิกำลังใจเพื่อความสะดวกต่อการส่งเอกสาร', stacks:['Vue 3', 'Tailwindcss','Node.js','Microsoft SQL Server','Pinia'], demo_link: 'https://web.mrgshrimp.com/thegift' },
   { id:'lily-chatbot', name:'Lily Chatbot', desc:'แชตบอทโทนอุ่น ช่วยสุขภาพใจ + Prompt Design', stacks:['Next.js (App Router)','RSC','OpenAI API','Vercel','Tailwind'] },
-  { id:'ev-rental', name:'EV Rental App', desc:'แอปเช่ารถไฟฟ้า UI คลีน จองง่าย แจ้งเตือนครบ', stacks:['React Native','Expo','Zustand','Stripe (mock)'] },
-  { id:'portfolio-kmutt', name:'KMUTT Orange Portfolio', desc:'พอร์ตสมัครมหาลัย โทนส้ม พระจอมฯ เนียน ๆ', stacks:['Next.js 15','Tailwind','RSC','Turbopack'] },
 ];
 
 export default function ProjectGallery() {
